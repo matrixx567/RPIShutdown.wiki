@@ -5,3 +5,4 @@ Welcome to the RPIShutdown wiki!
 * Generate ReadTheDocs documentation
 * Remove links to GithubPages in Readme
 * Remove GithubPages
+* Draw system overview (connections between board and RPI)
