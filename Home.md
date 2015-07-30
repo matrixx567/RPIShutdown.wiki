@@ -2,6 +2,7 @@ Welcome to the RPIShutdown wiki!
 
 # TODO
 
+* Add detection for rebooting (if possible)
 * Generate ReadTheDocs documentation
 * Remove links to GithubPages in Readme
 * Remove GithubPages
